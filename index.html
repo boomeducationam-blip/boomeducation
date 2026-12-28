@@ -460,8 +460,9 @@ body.travado{overflow:hidden}
    <h2>Ficha de <span>inscrição</span></h2>
    <p>A BOOM EDUCATION confere seus dados e entra em contato pelo WhatsApp ou e-mail, com o link de pagamento oficial. Você não paga nada agora.</p>
   </div>
-  <form name="ficha-inscricao" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
+  <form name="ficha-inscricao" method="POST" action="/obrigado" data-netlify="true" netlify-honeypot="bot-field">
    <input type="hidden" name="form-name" value="ficha-inscricao">
+   <input type="hidden" name="subject" value="Nova inscrição no site BOOM EDUCATION (%{submissionId})">
    <input type="hidden" name="indicado-por" value="BOOM EDUCATION">
    <p class="oculto"><label>Não preencha: <input name="bot-field"></label></p>
 
