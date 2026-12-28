@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOOM EDUCATION · Seu diploma de técnico a distância</title>
+<meta name="description" content="Curso técnico a distância com diploma de escola autorizada. Técnico Regular e Técnico por Competência, em parceria com a Faculdade Marinho. Inscreva-se online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0B1D3A;--azul2:#23406F;--azul3:#16305A;--amarelo:#FFC20E;--claro:#EAF0F9;--cinza:#4B5B70;--borda:#DCE3EC}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;color:var(--azul);background:#fff;font-size:18px;line-height:1.5}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;line-height:1.02;margin:0}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 28px;border-radius:12px;font-weight:700;text-decoration:none;font-size:18px;border:0;cursor:pointer;font-family:inherit;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(.96)}
+.btn-am{background:var(--amarelo);color:var(--azul)}
+.btn-az{background:var(--azul);color:#fff}
+.btn-linha{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.eyebrow{font-weight:700;letter-spacing:1.6px;text-transform:uppercase;font-size:14px}
+.tit{font-size:clamp(38px,5.4vw,58px);font-weight:800}
+.sub{color:var(--cinza);max-width:700px;font-size:19px}
+section{padding:84px 0}
+.cab{display:flex;flex-direction:column;gap:12px;margin-bottom:38px}
+
+/* topo */
+header{background:var(--azul);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.logo img{height:46px;width:auto}
+.logo-txt{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:28px;line-height:1}
+.logo-txt span{color:var(--amarelo)}
+.logo-txt small{display:block;font-family:Barlow,sans-serif;font-weight:500;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#C9D6E5;margin-top:4px}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+nav .btn{min-height:44px;padding:10px 18px;font-size:16px}
+
+/* hero */
+.hero{background:var(--azul);color:#fff;padding:70px 0 90px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-160px;top:-160px;width:520px;height:520px;border-radius:50%;background:var(--azul3)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero .eyebrow{color:var(--amarelo)}
+.hero h1{font-size:clamp(50px,7.4vw,92px);font-weight:800;text-transform:uppercase;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--amarelo)}
+.hero p.lead{font-size:21px;color:#DCE6F1;max-width:580px;margin-bottom:28px}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:14px}
+.selos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:16px;color:#C9D6E5}
+.selos span::before{content:"✓ ";color:var(--amarelo);font-weight:800}
+.precard{background:#fff;color:var(--azul);border-radius:22px;padding:30px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.precard .eyebrow{color:var(--azul2);font-size:13px}
+.precard .valor{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:64px;line-height:1;margin:6px 0}
+.precard .valor small{font-size:28px}
+.precard hr{border:0;border-top:1px solid var(--borda);margin:18px 0}
+.precard ul{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-direction:column;gap:10px}
+.precard li{display:flex;gap:10px}
+.precard li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--amarelo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%230B1D3A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;margin-top:2px}
+
+/* faixa beneficios */
+.faixa{background:var(--amarelo)}
+.faixa .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:30px;padding-bottom:30px}
+.faixa div{font-weight:600;font-size:17px;line-height:1.3}
+.faixa b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:800}
+
+/* por que */
+.motivos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.motivo{background:var(--claro);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.motivo .ico{width:52px;height:52px;border-radius:14px;background:var(--azul);color:var(--amarelo);display:flex;align-items:center;justify-content:center;font-size:26px}
+.motivo h3{font-size:28px}
+.motivo p{color:var(--cinza)}
+
+/* quiz */
+.quiz{background:var(--azul);color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center}
+.quiz h2{font-size:clamp(36px,4.6vw,50px);font-weight:800}
+.quiz h2 span{color:var(--amarelo)}
+.pergunta{font-weight:700;font-size:21px;margin-bottom:14px}
+.opcoes{display:flex;flex-wrap:wrap;gap:12px}
+.opc{font:inherit;font-weight:700;font-size:17px;padding:14px 22px;min-height:52px;border-radius:12px;border:2px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer}
+.opc:hover,.opc.on{background:var(--amarelo);border-color:var(--amarelo);color:var(--azul)}
+.resultado{margin-top:22px;background:var(--azul3);border-radius:16px;padding:22px;display:none}
+.resultado.on{display:block}
+.resultado strong{color:var(--amarelo);font-size:22px;font-family:"Barlow Condensed",sans-serif;display:block;margin-bottom:6px}
+
+/* cursos */
+.abas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.aba{font:inherit;font-weight:700;font-size:18px;padding:14px 26px;min-height:52px;border-radius:999px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer}
+.aba.on{background:var(--azul);color:#fff}
+.painel{display:none}
+.painel.on{display:block}
+.resumo{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;background:var(--claro);border-radius:20px;padding:28px;margin-bottom:26px;align-items:center}
+.resumo h3{font-size:36px;margin-bottom:8px}
+.resumo p{color:var(--cinza)}
+.preco-box{background:var(--azul);color:#fff;border-radius:16px;padding:22px}
+.preco-box .v{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:50px;line-height:1;color:var(--amarelo)}
+.preco-box small{display:block;font-size:15px;color:#DCE6F1;margin-top:8px;line-height:1.45}
+.req{margin-top:12px;font-size:16px;background:#FFF4CC;color:#3D2E00;border-radius:12px;padding:12px 16px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filtro{font:inherit;font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;border:1px solid var(--borda);background:#fff;color:var(--azul);cursor:pointer;min-height:40px}
+.filtro.on{background:var(--amarelo);border-color:var(--amarelo)}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.curso{border:2px solid var(--borda);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px;background:#fff;transition:border-color .15s,box-shadow .15s}
+.curso:hover{border-color:var(--amarelo);box-shadow:0 10px 30px rgba(11,29,58,.08)}
+.curso .area{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--azul2)}
+.curso h4{margin:0;font-family:"Barlow Condensed",sans-serif;font-size:27px;line-height:1.05}
+.curso p{color:var(--cinza);font-size:16px}
+.curso .onde{font-size:15px}
+.curso .onde b{color:var(--azul)}
+.curso .btn{margin-top:auto;min-height:46px;font-size:16px;padding:10px 18px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:p}
+.passo{position:relative;padding:26px;border-radius:18px;background:#fff;border:2px solid var(--borda)}
+.passo b{font-family:"Barlow Condensed",sans-serif;font-size:56px;line-height:1;color:var(--amarelo);-webkit-text-stroke:1px var(--azul);display:block;margin-bottom:8px}
+.passo h3{font-size:24px;margin-bottom:6px}
+.passo p{color:var(--cinza);font-size:16px}
+
+/* confianca */
+.confia{background:var(--claro)}
+.confia .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.bloco{background:#fff;border-radius:18px;padding:28px}
+.bloco h3{font-size:28px;margin-bottom:12px}
+.bloco ul{margin:0;padding-left:20px;color:var(--cinza)}
+.bloco li{margin-bottom:8px}
+
+/* form */
+.form-sec{background:var(--azul)}
+.form-grid{display:grid;grid-template-columns:.9fr 1.6fr;gap:40px;align-items:start}
+.form-lado{color:#fff;position:sticky;top:100px}
+.form-lado h2{font-size:clamp(40px,5vw,58px);font-weight:800}
+.form-lado h2 span{color:var(--amarelo)}
+.form-lado p{color:#C9D6E5;margin:14px 0}
+.form-lado ul{color:#DCE6F1;padding-left:20px}
+form{background:#fff;border-radius:22px;padding:32px}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{font-family:"Barlow Condensed",sans-serif;font-size:27px;font-weight:700;margin-bottom:14px;padding:0}
+.campos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 18px}
+.campos .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:16px}
+label em{font-style:normal;color:#B3261E}
+.dica{font-weight:400;font-size:15px;color:var(--cinza)}
+input,select{font:inherit;font-size:17px;padding:12px 14px;border:1px solid #B8C4D3;border-radius:10px;min-height:50px;width:100%;background:#fff;color:var(--azul)}
+input:focus,select:focus{outline:3px solid var(--amarelo);border-color:var(--azul2)}
+.aceite{flex-direction:row;align-items:flex-start;gap:12px;font-weight:500;font-size:16px;background:var(--claro);padding:16px;border-radius:12px}
+.aceite input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px}
+.oculto{display:none}
+.destaque-curso{outline:3px solid var(--amarelo);transition:outline .3s}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--azul2)}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin-top:12px;color:var(--cinza)}
+
+/* cta final */
+.cta{background:var(--amarelo);text-align:center}
+.cta h2{font-size:clamp(40px,6vw,68px);font-weight:800;text-transform:uppercase;margin-bottom:14px}
+.cta p{font-size:20px;max-width:640px;margin:0 auto 26px}
+
+footer{background:#071429;color:#A9BCD1;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;flex-direction:column;gap:14px}
+footer a{color:var(--amarelo)}
+footer strong{color:#fff}
+
+.flutuante{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}
+.flutuante .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+
+
+/* modais */
+.modal{position:fixed;inset:0;background:rgba(7,20,41,.78);z-index:50;display:none;align-items:flex-start;justify-content:center;padding:24px 14px;overflow-y:auto}
+.modal.on{display:flex}
+.modal-box{background:#fff;border-radius:22px;width:100%;max-width:760px;position:relative;margin:auto 0}
+.fechar{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:var(--claro);color:var(--azul);font-size:26px;cursor:pointer;z-index:2}
+.modal-topo{background:var(--azul);color:#fff;border-radius:22px 22px 0 0;padding:28px 70px 24px 32px}
+.modal-topo h2{font-size:clamp(34px,5vw,46px);font-weight:800}
+.modal-topo h2 span{color:var(--amarelo)}
+.modal-topo p{color:#C9D6E5;margin-top:8px}
+.modal-box form{border-radius:0 0 22px 22px}
+.det{padding:32px}
+.det .area{font-size:13px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--azul2)}
+.det h3{font-size:clamp(32px,5vw,42px);margin:6px 50px 14px 0}
+.det p{color:var(--cinza);margin-bottom:12px}
+.det .info{background:var(--claro);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;font-size:16px;margin:16px 0}
+.det .pz{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:44px;line-height:1;color:var(--azul2)}
+.curso-btn{font:inherit;text-align:left;border:2px solid var(--borda);border-radius:16px;padding:18px 20px;background:#fff;color:var(--azul);cursor:pointer;display:flex;flex-direction:column;gap:4px;min-height:96px;transition:border-color .15s,box-shadow .15s}
+.curso-btn:hover{border-color:var(--amarelo);box-shadow:0 8px 24px rgba(11,29,58,.08)}
+.curso-btn .area{font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--azul2)}
+.curso-btn b{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1.05}
+.curso-btn span.ver{font-size:15px;font-weight:600;color:var(--azul2);margin-top:auto}
+body.travado{overflow:hidden}
+
+@media(max-width:900px){
+ .hero .wrap,.quiz,.resumo,.form-grid,.confia .grid{grid-template-columns:1fr}
+ .motivos,.grade{grid-template-columns:1fr 1fr}
+ .modal-topo{padding:24px 64px 20px 22px}
+ .det{padding:24px}
+ .passos,.faixa .wrap{grid-template-columns:1fr 1fr}
+ nav a:not(.btn){display:none}
+ .form-lado{position:static}
+ .flutuante{display:block}
+ footer{padding-bottom:100px}
+}
+@media(max-width:600px){
+ .motivos,.passos,.campos{grid-template-columns:1fr}
+ section{padding:60px 0}
+ .quiz,form{padding:24px}
+ nav .btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#inicio" aria-label="BOOM EDUCATION, início">
+   <img src="logo.png" alt="BOOM EDUCATION e-learning" onerror="this.style.display='none';document.getElementById('logoTxt').style.display='block'">
+   <div id="logoTxt" class="logo-txt" style="display:none">BOOM <span>EDUCATION</span><small>e-learning · Parceiro Faculdade Marinho</small></div>
+  </a>
+  <nav>
+   <a href="#cursos">Cursos</a>
+   <a href="#como-funciona">Como funciona</a>
+   <a href="#duvidas">Dúvidas</a>
+   <a class="btn btn-am" href="#inscricao">Quero me inscrever</a>
+  </nav>
+ </div>
+</header>
+
+<main id="inicio">
+
+<!-- HERO -->
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <div class="eyebrow">Inscrições abertas · Turmas 2027</div>
+   <h1>Seu diploma de <em>técnico</em> sem sair do emprego</h1>
+   <p class="lead">Estude a distância, no seu ritmo, com diploma de escola técnica autorizada pelo Conselho Estadual de Educação. Já trabalha na área? Sua experiência pode virar diploma.</p>
+   <div class="acoes">
+    <a class="btn btn-am" href="#qual-curso">Descobrir meu curso</a>
+    <a class="btn btn-linha" href="#cursos">Ver todos os cursos</a>
+   </div>
+   <div class="selos"><span>100% a distância</span><span>Parcelado sem juros</span><span>Diploma de escola autorizada</span></div>
+  </div>
+  <div class="precard">
+   <div class="eyebrow">Técnico por Competência a partir de</div>
+   <div class="valor">R$ 810 <small>à vista</small></div>
+   <div style="color:var(--cinza)">ou R$ 897 em até 12x sem juros no cartão</div>
+   <hr>
+   <ul>
+    <li>Pra quem já trabalha na área e quer o diploma</li>
+    <li>Técnico Regular em 12x de R$ 170 pra quem está começando</li>
+    <li>Atendimento humano do primeiro contato até a matrícula</li>
+   </ul>
+   <a class="btn btn-az" style="width:100%" href="#inscricao">Garantir minha vaga</a>
+  </div>
+ </div>
+</div>
+
+<!-- FAIXA -->
+<div class="faixa">
+ <div class="wrap">
+  <div><b>25 cursos</b>técnicos pra escolher</div>
+  <div><b>EAD</b>estude de casa, no seu horário</div>
+  <div><b>12x</b>sem juros no cartão</div>
+  <div><b>Diploma</b>de escola técnica autorizada</div>
+ </div>
+</div>
+
+<!-- POR QUE -->
+<section>
+ <div class="wrap">
+  <div class="cab">
+   <div class="eyebrow" style="color:var(--azul2)">Por que fazer um curso técnico</div>
+   <h2 class="tit">Um diploma muda o jogo</h2>
+   <p class="sub">Muita gente competente perde uma vaga ou uma promoção só por não ter o papel que comprova o que já sabe fazer. O curso técnico resolve isso.</p>
+  </div>
+  <div class="motivos">
+   <div class="motivo"><div class="ico">📈</div><h3>Mais oportunidades</h3><p>Muitas vagas e processos seletivos pedem formação técnica. Com o diploma, você entra na disputa.</p></div>
+   <div class="motivo"><div class="ico">🏆</div><h3>Valorize sua experiência</h3><p>Na certificação por competência, os anos que você já trabalhou na área contam a seu favor.</p></div>
+   <div class="motivo"><div class="ico">⏰</div><h3>Sem largar o trabalho</h3><p>Tudo a distância, no seu horário. Ideal pra quem trabalha em turno, em obra ou longe de casa.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- QUIZ -->
+<section id="qual-curso" style="padding-top:0">
+ <div class="wrap">
+  <div class="quiz">
+   <div>
+    <div class="eyebrow" style="color:var(--amarelo)">Leva 10 segundos</div>
+    <h2>Qual curso é <span>pra mim?</span></h2>
+    <p style="color:#C9D6E5;margin-top:12px">Responda e a gente mostra o caminho certo pra você.</p>
+   </div>
+   <div>
+    <div class="pergunta">Você já trabalha (ou trabalhou) na área do curso que quer fazer?</div>
+    <div class="opcoes">
+     <button class="opc" type="button" data-r="comp">Sim, tenho experiência</button>
+     <button class="opc" type="button" data-r="reg">Não, quero começar do zero</button>
+    </div>
+    <div class="resultado" id="res-comp">
+     <strong>Seu caminho: Técnico por Competência</strong>
+     Sua experiência é comprovada e avaliada pela escola. Aprovado, você recebe o diploma de técnico. A partir de R$ 810 à vista.<br>
+     <span style="color:#C9D6E5;font-size:16px">Requisitos: mais de 18 anos, ensino médio completo e experiência comprovada.</span>
+     <div style="margin-top:14px"><a class="btn btn-am" href="#cursos" data-ir="comp">Ver cursos por Competência</a></div>
+    </div>
+    <div class="resultado" id="res-reg">
+     <strong>Seu caminho: Técnico Regular</strong>
+     Curso completo, com aulas, pra aprender a profissão do zero. Não precisa ter experiência. 12x de R$ 170 sem juros.
+     <div style="margin-top:14px"><a class="btn btn-am" href="#cursos" data-ir="reg">Ver cursos Regulares</a></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CURSOS -->
+<section id="cursos" style="background:#F7F9FC">
+ <div class="wrap">
+  <div class="cab">
+   <div class="eyebrow" style="color:var(--azul2)">Cursos e valores</div>
+   <h2 class="tit">Escolha seu curso</h2>
+   <p class="sub">Toque no curso pra ver do que se trata. Gostou? Toque em "Quero este curso" e ele já vai preenchido na sua ficha.</p>
+  </div>
+  <div class="abas" role="tablist">
+   <button class="aba on" role="tab" data-aba="comp">Técnico por Competência</button>
+   <button class="aba" role="tab" data-aba="reg">Técnico Regular</button>
+  </div>
+
+  <div class="painel on" id="painel-comp">
+   <div class="resumo">
+    <div>
+     <h3>Já trabalha na área? Transforme experiência em diploma.</h3>
+     <p>Você comprova o tempo de trabalho, passa pela avaliação da escola técnica e, aprovado, recebe o diploma de técnico. Prevista na LDB, art. 41.</p>
+     <div class="req"><strong>Requisitos:</strong> mais de 18 anos, ensino médio completo e experiência comprovada na área. A aprovação depende da avaliação da escola.</div>
+    </div>
+    <div class="preco-box">
+     <div style="font-weight:600">Boleto à vista</div>
+     <div class="v">R$ 810</div>
+     <small>ou R$ 897 em até 12x sem juros no cartão</small>
+    </div>
+   </div>
+   <div class="filtros" id="filtros"></div>
+   <div class="grade" id="grade-comp"></div>
+  </div>
+
+  <div class="painel" id="painel-reg">
+   <div class="resumo">
+    <div>
+     <h3>Quer aprender uma profissão do zero?</h3>
+     <p>Curso técnico completo, com aulas a distância e carga horária completa. Não precisa ter experiência na área.</p>
+     <div class="req"><strong>Requisito:</strong> ensino médio completo ou em andamento, conforme regras da escola. Confirmamos no atendimento.</div>
+    </div>
+    <div class="preco-box">
+     <div style="font-weight:600">No cartão, sem juros</div>
+     <div class="v">12x R$ 170</div>
+     <small>ou R$ 1.900 à vista · ou matrícula a partir de R$ 150 + 18x de R$ 147 no boleto</small>
+    </div>
+   </div>
+   <div class="grade" id="grade-reg"></div>
+  </div>
+  <p style="margin-top:22px;font-size:15px;color:var(--cinza)">Valores promocionais, sujeitos a alteração. Pagamento feito direto à Faculdade Marinho, pelo link oficial.</p>
+ </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+ <div class="wrap">
+  <div class="cab">
+   <div class="eyebrow" style="color:var(--azul2)">Como funciona</div>
+   <h2 class="tit">Da inscrição à matrícula em 4 passos</h2>
+  </div>
+  <div class="passos">
+   <div class="passo"><b>1</b><h3>Faça sua inscrição</h3><p>Preencha a ficha aqui no site em poucos minutos.</p></div>
+   <div class="passo"><b>2</b><h3>Receba orientação</h3><p>A BOOM confere seus dados e confirma se o curso é o ideal pra você.</p></div>
+   <div class="passo"><b>3</b><h3>Pague com segurança</h3><p>Você recebe o link oficial de pagamento da Faculdade Marinho.</p></div>
+   <div class="passo"><b>4</b><h3>Comece a estudar</h3><p>Matrícula confirmada, você recebe as orientações e começa.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- CONFIANÇA -->
+<section class="confia">
+ <div class="wrap">
+  <div class="cab">
+   <div class="eyebrow" style="color:var(--azul2)">Transparência</div>
+   <h2 class="tit">Estude com segurança</h2>
+  </div>
+  <div class="grid">
+   <div class="bloco">
+    <h3>Quem emite o seu diploma</h3>
+    <ul>
+     <li><strong>Técnico Regular:</strong> CEIC, Centro Educacional Ivanilson Costa, CNPJ 14.668.650/0001-14, Resolução 57/2026 do CEE/PA.</li>
+     <li><strong>Por Competência:</strong> SEI, Sistema de Ensino Integrado, CNPJ 23.146.803/0001-54, Resoluções 396/2024, 653/2024 e 137/2025 do CEE/PA.</li>
+     <li><strong>Eletrotécnica, Eletromecânica e Secretaria Escolar:</strong> ITECC, Centro Educacional Carajás, Resolução 14/2024 do CEE/PA.</li>
+    </ul>
+   </div>
+   <div class="bloco">
+    <h3>Seu pagamento é seguro</h3>
+    <ul>
+     <li>Você paga <strong>direto à Faculdade Marinho</strong>, pelo link oficial.</li>
+     <li>A BOOM EDUCATION <strong>não recebe dinheiro de alunos</strong>.</li>
+     <li>Seus dados são usados <strong>só para a matrícula</strong>, conforme a LGPD.</li>
+     <li>Atendimento de segunda a sexta, das 10h às 14h.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CHAMADA INSCRIÇÃO -->
+<section id="inscrever" class="form-sec">
+ <div class="wrap" style="text-align:center;color:#fff;max-width:760px">
+  <div class="eyebrow" style="color:var(--amarelo)">Última etapa</div>
+  <h2 class="tit" style="color:#fff;margin:10px 0 14px">Garanta sua <span style="color:var(--amarelo)">vaga</span></h2>
+  <p style="color:#C9D6E5;font-size:19px;margin-bottom:26px">Preencha a ficha em uns 5 minutos. Tenha em mãos RG, CPF e CEP. Você só paga depois de confirmar tudo com a gente.</p>
+  <a class="btn btn-am" href="#inscricao" style="font-size:20px">Preencher minha ficha de inscrição</a>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" class="faq" style="background:#F7F9FC">
+ <div class="wrap" style="max-width:860px">
+  <div class="cab"><h2 class="tit">Dúvidas frequentes</h2></div>
+  <details><summary>O diploma tem validade?</summary><p>Sim. O diploma é emitido por escola técnica autorizada pelo Conselho Estadual de Educação do Pará. A certificação por competência é prevista na LDB, art. 41.</p></details>
+  <details><summary>Qual a diferença entre Regular e Competência?</summary><p>O Regular é o curso completo, com aulas, pra quem está começando. O por Competência é pra quem já trabalha na área: sua experiência é comprovada e avaliada pela escola.</p></details>
+  <details><summary>Como comprovo minha experiência?</summary><p>Com carteira de trabalho, declaração da empresa ou outros documentos que mostrem que você atua na área. Te orientamos no atendimento sobre o que vale pro seu caso.</p></details>
+  <details><summary>Preciso ir a algum lugar?</summary><p>O curso é a distância. Se houver alguma etapa específica da escola pro seu curso, avisamos antes da matrícula.</p></details>
+  <details><summary>Pra quem eu pago?</summary><p>Direto à Faculdade Marinho, pelo link oficial que você recebe depois da inscrição. A BOOM EDUCATION não recebe pagamentos de alunos.</p></details>
+  <details><summary>Quanto tempo leva?</summary><p>Depende do curso, da análise dos documentos e da avaliação. O prazo atualizado é informado no atendimento.</p></details>
+  <details><summary>Meu conselho profissional aceita?</summary><p>Algumas profissões têm regras próprias de registro. Antes de pagar, confirme com a gente a regra da sua área.</p></details>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+ <div class="wrap">
+  <h2>2027 é o seu ano</h2>
+  <p>Cada mês sem diploma é uma oportunidade que passa. Faça sua inscrição agora e comece seu técnico.</p>
+  <a class="btn btn-az" href="#inscricao" style="font-size:20px">Quero me inscrever agora</a>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><strong>BOOM EDUCATION e-learning</strong> · uma facilitadora da informação · Parceira de divulgação da Faculdade Marinho</div>
+  <div>Atendimento: segunda a sexta, das 10h às 14h · E-mail: <a href="mailto:boomeducationam@gmail.com">boomeducationam@gmail.com</a> · Instagram: <a href="https://instagram.com/boomeducation" target="_blank" rel="noopener">@boomeducation</a></div>
+  <div>A BOOM EDUCATION é parceira de divulgação e recebe comissão por matrícula. Matrícula, pagamento e suporte são da Faculdade Marinho. Cursos ofertados e diplomas emitidos pelas escolas técnicas citadas. Valores promocionais, sujeitos a alteração.</div>
+ </div>
+</footer>
+
+
+<!-- MODAL FICHA -->
+<div class="modal" id="modal-ficha" role="dialog" aria-modal="true" aria-label="Ficha de inscrição">
+ <div class="modal-box">
+  <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+  <div class="modal-topo">
+   <h2>Ficha de <span>inscrição</span></h2>
+   <p>A BOOM EDUCATION confere seus dados e entra em contato pelo WhatsApp ou e-mail, com o link de pagamento oficial. Você não paga nada agora.</p>
+  </div>
+  <form name="ficha-inscricao" method="POST" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="ficha-inscricao">
+   <input type="hidden" name="indicado-por" value="BOOM EDUCATION">
+   <p class="oculto"><label>Não preencha: <input name="bot-field"></label></p>
+
+   <fieldset>
+    <legend>📚 Curso</legend>
+    <div class="campos">
+     <label class="full">Curso desejado <em>*</em>
+      <select name="curso" id="campo-curso" required>
+       <option value="">Selecione</option>
+       <optgroup label="Técnico por Competência" id="og-comp"></optgroup>
+       <optgroup label="Técnico Regular" id="og-reg"></optgroup>
+       <option>Ainda não sei, quero orientação</option>
+      </select>
+     </label>
+     <label class="full">Forma de pagamento que prefere <em>*</em>
+      <span class="dica">Vamos confirmar com você as condições do curso escolhido antes de enviar o link de pagamento.</span>
+      <select name="forma-pagamento" required>
+       <option value="">Selecione</option>
+       <option>Cartão de crédito parcelado</option>
+       <option>À vista (Pix ou boleto)</option>
+       <option>Boleto parcelado</option>
+      </select>
+     </label>
+    </div>
+   </fieldset>
+
+   <fieldset>
+    <legend>🧍‍♂️ Dados pessoais</legend>
+    <div class="campos">
+     <label class="full">Nome completo <em>*</em><input name="nome" required autocomplete="name"></label>
+     <label>RG <em>*</em><input name="rg" required></label>
+     <label>Órgão emissor <em>*</em><input name="orgao-emissor" required placeholder="Ex.: SSP/AM"></label>
+     <label>CPF <em>*</em><input name="cpf" required inputmode="numeric" placeholder="000.000.000-00" pattern="[0-9.\-\s]{11,14}"></label>
+     <label>Data de nascimento <em>*</em><input name="data-nascimento" type="date" required></label>
+     <label>Naturalidade (cidade onde nasceu) <em>*</em><input name="naturalidade" required></label>
+     <label>Estado onde nasceu <em>*</em><input name="estado-nascimento" required maxlength="2" placeholder="Ex.: AM"></label>
+    </div>
+   </fieldset>
+
+   <fieldset>
+    <legend>👨‍👩‍👧 Filiação</legend>
+    <div class="campos">
+     <label class="full">Nome da mãe ou responsável <em>*</em><input name="nome-mae" required></label>
+     <label class="full">Nome do pai ou responsável<input name="nome-pai"></label>
+    </div>
+   </fieldset>
+
+   <fieldset>
+    <legend>🏠 Endereço</legend>
+    <div class="campos">
+     <label>CEP <em>*</em><input name="cep" id="cep" required inputmode="numeric" placeholder="00000-000" autocomplete="postal-code"></label>
+     <label>Logradouro (rua, avenida) <em>*</em><input name="logradouro" id="logradouro" required autocomplete="address-line1"></label>
+     <label>Número <em>*</em><input name="numero" required></label>
+     <label>Complemento<input name="complemento"></label>
+     <label>Bairro <em>*</em><input name="bairro" id="bairro" required></label>
+     <label>Cidade <em>*</em><input name="cidade" id="cidade" required autocomplete="address-level2"></label>
+     <label>Estado <em>*</em><input name="estado" id="estado" required maxlength="2" placeholder="Ex.: AM"></label>
+    </div>
+   </fieldset>
+
+   <fieldset>
+    <legend>📞 Contatos</legend>
+    <div class="campos">
+     <label>E-mail <em>*</em><input name="email" type="email" required autocomplete="email"></label>
+     <label>Telefone / WhatsApp com DDD <em>*</em><input name="telefone" type="tel" required inputmode="tel" placeholder="(92) 90000-0000" autocomplete="tel"></label>
+    </div>
+   </fieldset>
+
+   <fieldset>
+    <legend>💳 Responsável pelo pagamento</legend>
+    <div class="campos">
+     <label>Nome do responsável <em>*</em><input name="responsavel-pagamento" required placeholder="Se for você, repita seu nome"></label>
+     <label>Telefone do responsável <em>*</em><input name="telefone-responsavel" type="tel" required inputmode="tel"></label>
+    </div>
+   </fieldset>
+
+   <label class="aceite"><input type="checkbox" name="autorizacao-lgpd" value="Autorizo" required>
+    <span>Autorizo o envio dos meus dados à Faculdade Marinho e à escola técnica responsável pelo curso, somente para realizar minha matrícula, avaliação e emissão de documentos. Meus dados não serão usados para outros fins. <em>*</em></span>
+   </label>
+
+   <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+    <button class="btn btn-am" type="submit" style="font-size:19px">Enviar minha inscrição</button>
+    <span style="color:var(--cinza);font-size:15px">Você não paga nada agora.</span>
+   </div>
+  </form>
+ </div>
+</div>
+
+<!-- MODAL CURSO -->
+<div class="modal" id="modal-curso" role="dialog" aria-modal="true" aria-label="Detalhes do curso">
+ <div class="modal-box" style="max-width:600px">
+  <button class="fechar" type="button" data-fechar aria-label="Fechar">×</button>
+  <div class="det">
+   <div class="area" id="d-area"></div>
+   <h3 id="d-nome"></h3>
+   <p id="d-desc"></p>
+   <div class="info">
+    <div><strong>Onde trabalhar:</strong> <span id="d-onde"></span></div>
+    <div><strong>Pra quem é:</strong> <span id="d-quem"></span></div>
+   </div>
+   <div class="req" id="d-req"></div>
+   <div style="display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:18px 0">
+    <span class="pz" id="d-preco"></span><span style="color:var(--cinza);font-size:16px" id="d-cond"></span>
+   </div>
+   <button class="btn btn-am" type="button" id="d-quero" style="width:100%;font-size:19px">Quero este curso</button>
+  </div>
+ </div>
+</div>
+
+<div class="flutuante"><a class="btn btn-am" href="#inscricao">Quero me inscrever</a></div>
+
+<script>
+const comp = [
+ ['Indústria','Eletrotécnica','Instalação, manutenção e projetos de sistemas elétricos de baixa e média tensão.','indústrias, usinas, obras e concessionárias de energia'],
+ ['Indústria','Eletromecânica','Une elétrica e mecânica na montagem, operação e manutenção de máquinas industriais.','indústrias, usinas, mineração e manutenção'],
+ ['Indústria','Automação Industrial','Sensores, CLPs e sistemas automatizados de produção.','indústrias, usinas e empresas de manutenção'],
+ ['Indústria','Eletrônica','Montagem, teste e reparo de circuitos e equipamentos eletrônicos.','indústrias, assistências técnicas e telecom'],
+ ['Indústria','Metalurgia','Processos de transformação de metais, controle de produção e de qualidade.','siderúrgicas, fundições e indústria metalmecânica'],
+ ['Indústria','Qualidade','Controle de processos e documentos, não conformidades, indicadores e auditorias ISO.','indústrias, obras e empresas certificadas'],
+ ['Indústria','Sistemas de Energia Renovável','Instalação e manutenção de sistemas de energia solar e outras fontes limpas.','empresas de energia solar, usinas e obras'],
+ ['Manutenção','Manutenção de Máquinas Industriais','Manutenção preventiva e corretiva de máquinas e equipamentos de produção.','indústrias, mineração e manutenção industrial'],
+ ['Manutenção','Manutenção de Máquinas Pesadas','Manutenção de tratores, escavadeiras, caminhões e equipamentos de grande porte.','mineração, obras, agronegócio e locadoras'],
+ ['Manutenção','Manutenção de Máquinas Navais','Manutenção de motores e sistemas de embarcações.','estaleiros, portos e transporte fluvial'],
+ ['Segurança','Combate a Incêndio','Prevenção, combate a incêndios e atendimento a emergências.','indústrias, brigadas, shoppings e eventos'],
+ ['Segurança','Defesa Civil','Prevenção de desastres, planos de emergência e apoio à população.','prefeituras, órgãos públicos e empresas'],
+ ['Segurança','Trânsito','Educação, fiscalização e organização do trânsito.','órgãos de trânsito, prefeituras e transportadoras'],
+ ['Negócios e serviços','Marketing','Divulgação, redes sociais, campanhas e relacionamento com clientes.','empresas de todos os setores e agências'],
+ ['Negócios e serviços','Vendas','Técnicas de venda, negociação e atendimento ao cliente.','comércio, indústria e serviços'],
+ ['Negócios e serviços','Serviços Jurídicos','Apoio a rotinas de escritórios de advocacia, cartórios e departamentos jurídicos.','escritórios, cartórios e empresas'],
+ ['Negócios e serviços','Secretaria Escolar','Documentação e rotinas administrativas de escolas.','escolas públicas e particulares'],
+ ['Negócios e serviços','Desenvolvimento de Sistemas','Criação de programas, sites e aplicativos.','empresas de tecnologia e setores de TI'],
+ ['Negócios e serviços','Redes de Computadores','Instalação e manutenção de redes, servidores e internet.','provedores, empresas e setores de TI'],
+ ['Negócios e serviços','Eventos','Planejamento, organização e execução de eventos.','buffets, hotéis, agências e empresas'],
+ ['Negócios e serviços','Gastronomia','Técnicas de cozinha, cardápios e gestão de cozinha.','restaurantes, hotéis e negócio próprio'],
+ ['Negócios e serviços','Design de Interiores','Projetos de ambientes residenciais e comerciais.','escritórios de arquitetura, lojas e autônomo']
+];
+const reg = [
+ ['Regular','Segurança do Trabalho','Prevenção de acidentes e doenças do trabalho: inspeções, treinamentos, análise de riscos e NRs. São 21 matérias, como primeiros socorros, combate a incêndio e ergonomia.','obras, indústrias, mineração e energia'],
+ ['Regular','Administração','Gestão de pessoas, finanças, marketing e logística nas rotinas de uma empresa.','empresas de todos os setores'],
+ ['Regular','Agrimensura','Topografia, CAD, georreferenciamento e medição de terrenos.','obras, mineração, agronegócio e topografia']
+];
+const nomeOp = (tipo, n) => (tipo==='comp' ? 'Competência · ' : 'Regular · ') + 'Técnico em ' + n;
+
+function montaOpcoes(){
+ const ogc=document.getElementById('og-comp'), ogr=document.getElementById('og-reg');
+ comp.forEach(c=>{const o=document.createElement('option');o.textContent=nomeOp('comp',c[1]);ogc.appendChild(o);});
+ reg.forEach(c=>{const o=document.createElement('option');o.textContent=nomeOp('reg',c[1]);ogr.appendChild(o);});
+}
+const INFO={
+ comp:{quem:'quem já trabalha na área e consegue comprovar a experiência',req:'<strong>Requisitos:</strong> mais de 18 anos, ensino médio completo e experiência comprovada na área. A aprovação depende da avaliação da escola.',preco:'R$ 810',cond:'no boleto à vista · ou R$ 897 em até 12x sem juros no cartão',label:'Técnico por Competência'},
+ reg:{quem:'quem quer aprender a profissão do zero, sem precisar de experiência',req:'<strong>Como é:</strong> curso completo, com aulas a distância e carga horária completa.',preco:'12x R$ 170',cond:'sem juros no cartão · ou R$ 1.900 à vista · ou matrícula + 18x de R$ 147 no boleto',label:'Técnico Regular'}
+};
+let atual=null;
+function card(tipo,c){
+ const b=document.createElement('button');b.type='button';b.className='curso-btn';b.dataset.area=c[0];
+ b.innerHTML='<span class="area">'+(tipo==='comp'?c[0]:'Técnico Regular')+'</span><b>Técnico em '+c[1]+'</b><span class="ver">Ver do que se trata →</span>';
+ b.addEventListener('click',()=>abrirCurso(tipo,c));
+ return b;
+}
+function abrirCurso(tipo,c){
+ const i=INFO[tipo];atual=nomeOp(tipo,c[1]);
+ document.getElementById('d-area').textContent=i.label+(tipo==='comp'?' · '+c[0]:'');
+ document.getElementById('d-nome').textContent='Técnico em '+c[1];
+ document.getElementById('d-desc').textContent=c[2];
+ document.getElementById('d-onde').textContent=c[3];
+ document.getElementById('d-quem').textContent=i.quem;
+ document.getElementById('d-req').innerHTML=i.req;
+ document.getElementById('d-preco').textContent=i.preco;
+ document.getElementById('d-cond').textContent=i.cond;
+ abrir('modal-curso');
+}
+function abrir(id){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('on'));const m=document.getElementById(id);m.classList.add('on');m.scrollTop=0;document.body.classList.add('travado');}
+function fechar(){document.querySelectorAll('.modal').forEach(m=>m.classList.remove('on'));document.body.classList.remove('travado');}
+document.querySelectorAll('[data-fechar]').forEach(b=>b.addEventListener('click',fechar));
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)fechar();}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')fechar();});
+document.getElementById('d-quero').addEventListener('click',()=>{escolher(atual);abrir('modal-ficha');});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#inscricao"]');if(a){e.preventDefault();abrir('modal-ficha');}});
+function escolher(valor){
+ const s=document.getElementById('campo-curso');s.value=valor;
+ s.classList.add('destaque-curso');setTimeout(()=>s.classList.remove('destaque-curso'),2200);
+}
+function montaGrades(){
+ const gc=document.getElementById('grade-comp'), gr=document.getElementById('grade-reg');
+ comp.forEach(c=>gc.appendChild(card('comp',c)));
+ reg.forEach(c=>gr.appendChild(card('reg',c)));
+ const areas=['Todos'].concat([...new Set(comp.map(c=>c[0]))]);
+ const f=document.getElementById('filtros');
+ areas.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.className='filtro'+(i===0?' on':'');b.textContent=a;
+  b.addEventListener('click',()=>{f.querySelectorAll('.filtro').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+   gc.querySelectorAll('.curso-btn').forEach(el=>{el.style.display=(a==='Todos'||el.dataset.area===a)?'':'none';});});
+  f.appendChild(b);});
+}
+function abrirAba(qual){
+ document.querySelectorAll('.aba').forEach(a=>a.classList.toggle('on',a.dataset.aba===qual));
+ document.querySelectorAll('.painel').forEach(p=>p.classList.toggle('on',p.id==='painel-'+qual));
+}
+document.querySelectorAll('.aba').forEach(a=>a.addEventListener('click',()=>abrirAba(a.dataset.aba)));
+document.querySelectorAll('.opc').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.opc').forEach(x=>x.classList.toggle('on',x===b));
+ document.getElementById('res-comp').classList.toggle('on',b.dataset.r==='comp');
+ document.getElementById('res-reg').classList.toggle('on',b.dataset.r==='reg');
+}));
+document.querySelectorAll('[data-ir]').forEach(a=>a.addEventListener('click',()=>abrirAba(a.dataset.ir)));
+
+// Preenche endereço pelo CEP (ViaCEP)
+document.getElementById('cep').addEventListener('blur',async e=>{
+ const cep=e.target.value.replace(/\D/g,'');if(cep.length!==8)return;
+ try{const r=await fetch('https://viacep.com.br/ws/'+cep+'/json/');const j=await r.json();if(j.erro)return;
+  const set=(id,v)=>{const el=document.getElementById(id);if(el&&!el.value)el.value=v||'';};
+  set('logradouro',j.logradouro);set('bairro',j.bairro);set('cidade',j.localidade);set('estado',j.uf);
+ }catch(_){}
+});
+
+montaOpcoes();montaGrades();
+</script>
+</body>
+</html>
